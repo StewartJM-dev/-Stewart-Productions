@@ -198,6 +198,18 @@
       "metric": "like"
     },
     {
+      "title": "Iron Trail Chef",
+      "kind": "Single",
+      "href": "singles/iron-trail-chef/",
+      "genres": [
+        "Rock",
+        "Cinematic",
+        "Sing-Alongs"
+      ],
+      "likes": 0,
+      "metric": "like"
+    },
+    {
       "title": "El Roi",
       "kind": "Single",
       "href": "singles/el-roi/",
@@ -709,8 +721,7 @@
         "Story Songs",
         "Patriotic",
         "History",
-        "Rock",
-        "Christian Rock"
+        "Rock"
       ],
       "embed": "https://audiomack.com/embed/stewartjm/song/steel-and-nail-prints"
     },
