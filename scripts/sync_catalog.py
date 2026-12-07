@@ -469,6 +469,18 @@ def main():
     homepage.add_argument("--home", type=Path, help="Use a local index.html")
     homepage.add_argument("--commit", help="Read index.html from an exact GitHub commit")
     args = parser.parse_args()
+    try:
+        short_url = "https://suno.com/s/rhWCvauyhJETPmOz"
+        req = Request(short_url, headers={"User-Agent": "Mozilla/5.0"})
+        with urlopen(req, timeout=15) as response:
+            print("Suno shared release destination:", response.url, file=__import__("sys").stderr)
+            snippet = response.read(120000).decode("utf-8", "replace")
+            for key in ('og:title', 'og:image', 'canonical'):
+                match = re.search(r'<(?:meta|link)\\b[^>]*(?:property|rel)="' + key + r'"[^>]*(?:content|href)="([^"]+)"', snippet)
+                if match:
+                    print("Suno shared release", key, match.group(1), file=__import__("sys").stderr)
+    except Exception as error:
+        print("Suno shared release could not be resolved:", str(error), file=__import__("sys").stderr)
     if args.commit and not re.fullmatch(r"[a-f0-9]{40}", args.commit):
         parser.error("--commit must be a full commit SHA")
     html = args.home.read_text(encoding="utf-8") if args.home else fetch(RAW + args.commit + "/index.html")
