@@ -521,6 +521,7 @@ def main():
         "changes": changes, "added": added, "warnings": warnings,
         "observed": dict(Counter(release.provider + " " + release.category for release in [*audiomack, *suno, *youtube])),
         "audiomack_album_tracks": len(album_tracks),
+        "suno_observed_titles": [{"title": r.title, "id": r.identity} for r in suno],
     }, ensure_ascii=False))
 
 
