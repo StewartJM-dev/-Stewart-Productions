@@ -42,6 +42,7 @@ jobs:
 
           plan = json.loads((Path(os.environ["RUNNER_TEMP"]) / "catalog-plan.json").read_text())
           print("Observed:", plan["observed"])
+          print("Suno releases seen:", plan.get("suno_observed_titles", []))
           print("Added:", plan["added"])
           for warning in plan["warnings"]:
               print(f"::warning::{warning}")
