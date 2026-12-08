@@ -122,6 +122,20 @@
       "metric": "favorite"
     },
     {
+      "title": "The Promise",
+      "kind": "Single",
+      "href": "singles/the-promise/",
+      "genres": [
+        "Story Songs",
+        "Rock",
+        "Ballads",
+        "Cinematic",
+        "Celtic"
+      ],
+      "likes": 1,
+      "metric": "like"
+    },
+    {
       "title": "The Light Hasn't Gone Out",
       "kind": "Single",
       "href": "singles/the-light-hasn-t-gone-out/",
@@ -213,6 +227,29 @@
       "metric": "like"
     },
     {
+      "title": "The Promised Seed",
+      "kind": "Single",
+      "href": "singles/the-promised-seed/",
+      "genres": [
+        "Christmas",
+        "Celtic"
+      ],
+      "likes": 1,
+      "metric": "like"
+    },
+    {
+      "title": "The Road To Egypt",
+      "kind": "Single",
+      "href": "singles/the-road-to-egypt/",
+      "genres": [
+        "Ballads",
+        "Cinematic",
+        "Celtic"
+      ],
+      "likes": 0,
+      "metric": "like"
+    },
+    {
       "title": "Tidings of Glory and Rest",
       "kind": "Single",
       "href": "singles/tidings-of-glory-and-rest/",
@@ -235,17 +272,6 @@
         "Rock",
         "Cinematic",
         "Hymns & Worship",
-        "Celtic"
-      ],
-      "likes": 0,
-      "metric": "like"
-    },
-    {
-      "title": "The Promised Seed",
-      "kind": "Single",
-      "href": "singles/the-promised-seed/",
-      "genres": [
-        "Christmas",
         "Celtic"
       ],
       "likes": 0,
