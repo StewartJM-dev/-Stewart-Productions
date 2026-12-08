@@ -213,6 +213,45 @@
       "metric": "like"
     },
     {
+      "title": "Tidings of Glory and Rest",
+      "kind": "Single",
+      "href": "singles/tidings-of-glory-and-rest/",
+      "genres": [
+        "Faith",
+        "Rock",
+        "Cinematic",
+        "Hymns & Worship",
+        "Celtic"
+      ],
+      "likes": 0,
+      "metric": "like"
+    },
+    {
+      "title": "Rejoice, Emmanuel",
+      "kind": "Single",
+      "href": "singles/rejoice-emmanuel/",
+      "genres": [
+        "Faith",
+        "Rock",
+        "Cinematic",
+        "Hymns & Worship",
+        "Celtic"
+      ],
+      "likes": 0,
+      "metric": "like"
+    },
+    {
+      "title": "The Promised Seed",
+      "kind": "Single",
+      "href": "singles/the-promised-seed/",
+      "genres": [
+        "Christmas",
+        "Celtic"
+      ],
+      "likes": 0,
+      "metric": "like"
+    },
+    {
       "title": "Iron Trail Chef",
       "kind": "Single",
       "href": "singles/iron-trail-chef/",
@@ -581,11 +620,8 @@
       "genres": [
         "Faith",
         "Family & Life",
-        "Story Songs",
         "Thanksgiving",
-        "Rock",
-        "Ballads",
-        "Cinematic"
+        "Rock"
       ],
       "embed": "https://audiomack.com/embed/stewartjm/song/are-you-still-thankful"
     },
