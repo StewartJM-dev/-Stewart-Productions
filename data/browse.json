@@ -379,6 +379,16 @@
       "metric": "favorite"
     },
     {
+      "title": "The Other Guy",
+      "kind": "Video",
+      "href": "videos/the-other-guy-IXWsIeQse-U/",
+      "genres": [
+        "Faith"
+      ],
+      "likes": 78,
+      "metric": "like"
+    },
+    {
       "title": "Steel and Nail Prints",
       "kind": "Video",
       "href": "videos/steel-and-nail-prints/",
@@ -391,6 +401,22 @@
         "Christian Rock"
       ],
       "likes": 8,
+      "metric": "like"
+    },
+    {
+      "title": "When You Think You’re Beyond Redemption… Someone Is Calling You #Shorts",
+      "kind": "Video",
+      "href": "videos/when-you-think-youre-beyond-redemption-someone-is-calling-you-shorts/",
+      "genres": [],
+      "likes": 6,
+      "metric": "like"
+    },
+    {
+      "title": "Steel and Nail Prints | Built to Take a Hit #Shorts",
+      "kind": "Video",
+      "href": "videos/steel-and-nail-prints-built-to-take-a-hit-shorts/",
+      "genres": [],
+      "likes": 6,
       "metric": "like"
     },
     {
@@ -428,6 +454,18 @@
       ],
       "likes": 1,
       "metric": "like"
+    },
+    {
+      "title": "The Man You Promised to Become | The Other Guy #Shorts",
+      "kind": "Video",
+      "href": "videos/the-man-you-promised-to-become-the-other-guy-shorts/",
+      "genres": []
+    },
+    {
+      "title": "Son, Let Me Tell You Who We Are | Steel and Nail Prints #Shorts",
+      "kind": "Video",
+      "href": "videos/son-let-me-tell-you-who-we-are-steel-and-nail-prints-shorts/",
+      "genres": []
     },
     {
       "title": "Dream Garage",
@@ -789,7 +827,7 @@
       "embed": "https://audiomack.com/embed/stewartjm/song/one-life"
     },
     {
-      "title": "Steel and Nail Prints",
+      "title": "Steel And Nail Prints",
       "kind": "Album track",
       "album": "Hold the Line",
       "href": "albums/hold-the-line/#listen",
