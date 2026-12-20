@@ -397,6 +397,24 @@
       "metric": "like"
     },
     {
+      "title": "When You Think You’re Beyond Redemption… Someone Is Calling You #Shorts",
+      "kind": "Video",
+      "href": "videos/when-you-think-youre-beyond-redemption-someone-is-calling-you-shorts/",
+      "genres": [],
+      "likes": 24,
+      "metric": "like"
+    },
+    {
+      "title": "When Celtic Music Meets Christmas | Tidings of Glory and Rest",
+      "kind": "Video",
+      "href": "videos/when-celtic-music-meets-christmas-tidings-of-glory-and-rest/",
+      "genres": [
+        "Christmas"
+      ],
+      "likes": 20,
+      "metric": "like"
+    },
+    {
       "title": "When Celtic Music Meets the King of Kings Rejoice, Emmanuel #Shorts #celtics #christmas #christian",
       "kind": "Video",
       "href": "videos/when-celtic-music-meets-the-king-of-kings-rejoice-emmanuel-shorts-celtics-christ/",
@@ -420,14 +438,6 @@
         "Christian Rock"
       ],
       "likes": 8,
-      "metric": "like"
-    },
-    {
-      "title": "When You Think You’re Beyond Redemption… Someone Is Calling You #Shorts",
-      "kind": "Video",
-      "href": "videos/when-you-think-youre-beyond-redemption-someone-is-calling-you-shorts/",
-      "genres": [],
-      "likes": 6,
       "metric": "like"
     },
     {
@@ -478,14 +488,6 @@
       "title": "The Light Hasn’t Gone Out | A Christmas Song for a Troubled World",
       "kind": "Video",
       "href": "videos/the-light-hasnt-gone-out-a-christmas-song-for-a-troubled-world/",
-      "genres": [
-        "Christmas"
-      ]
-    },
-    {
-      "title": "When Celtic Music Meets Christmas | Tidings of Glory and Rest",
-      "kind": "Video",
-      "href": "videos/when-celtic-music-meets-christmas-tidings-of-glory-and-rest/",
       "genres": [
         "Christmas"
       ]
