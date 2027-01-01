@@ -238,6 +238,27 @@
       "metric": "like"
     },
     {
+      "title": "Eden to Eternity",
+      "kind": "Single",
+      "href": "singles/eden-to-eternity/",
+      "genres": [
+        "Celtic"
+      ],
+      "likes": 0,
+      "metric": "like"
+    },
+    {
+      "title": "Auld Lang Syne",
+      "kind": "Single",
+      "href": "singles/auld-lang-syne/",
+      "genres": [
+        "Ballads",
+        "Sing-Alongs"
+      ],
+      "likes": 0,
+      "metric": "like"
+    },
+    {
       "title": "The Road To Egypt",
       "kind": "Single",
       "href": "singles/the-road-to-egypt/",
@@ -501,18 +522,20 @@
       "metric": "like"
     },
     {
+      "title": "From Eden to Eternity | The Promise — Official Album Teaser #Shorts",
+      "kind": "Video",
+      "href": "videos/from-eden-to-eternity-the-promise-official-album-teaser-shorts/",
+      "genres": [],
+      "likes": 0,
+      "metric": "like"
+    },
+    {
       "title": "The Light Hasn’t Gone Out | A Christmas Song for a Troubled World",
       "kind": "Video",
       "href": "videos/the-light-hasnt-gone-out-a-christmas-song-for-a-troubled-world/",
       "genres": [
         "Christmas"
       ]
-    },
-    {
-      "title": "From Eden to Eternity | The Promise — Official Album Teaser #Shorts",
-      "kind": "Video",
-      "href": "videos/from-eden-to-eternity-the-promise-official-album-teaser-shorts/",
-      "genres": []
     },
     {
       "title": "Dream Garage",
